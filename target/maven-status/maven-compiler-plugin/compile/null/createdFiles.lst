@@ -1,0 +1,6 @@
+org/acme/SumResource.class
+org/acme/MyEntity.class
+org/acme/SumResult.class
+org/acme/SumResource$SumRequest.class
+org/acme/GreetingResource.class
+org/acme/MyEntityResource.class
